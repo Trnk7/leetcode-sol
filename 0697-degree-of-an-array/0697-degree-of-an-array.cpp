@@ -17,8 +17,8 @@ public:
             }
         }
         int minlen=nums.size();
-        for(auto it=mp.begin();it!=mp.end();it++){
-            vector<int> val = it->second;
+        for(auto it:mp){
+            vector<int> val = it.second;
             if(val[2]==frq){
                 minlen = min(minlen,(val[1]-val[0])+1);
             }

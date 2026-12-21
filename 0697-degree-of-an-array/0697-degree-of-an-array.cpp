@@ -8,15 +8,15 @@ public:
             if(mp.contains(nums[i])){
                 mp[nums[i]][2]++;
                 mp[nums[i]][1]=i;
-                if(mp[nums[i]][2]>frq){
-                    frq = mp[nums[i]][2];
-                }
+
+                frq = max(frq,mp[nums[i]][2]);
+                
             }else{
                 mp[nums[i]]={i,i,1};
 
             }
         }
-        int minlen=INT_MAX;
+        int minlen=nums.size();
         for(auto it=mp.begin();it!=mp.end();it++){
             vector<int> val = it->second;
             if(val[2]==frq){

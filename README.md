@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Trnk7/leetcode-sol/tree/master/0179-largest-number) |
 | [0273-integer-to-english-words](https://github.com/Trnk7/leetcode-sol/tree/master/0273-integer-to-english-words) |
 | [0389-find-the-difference](https://github.com/Trnk7/leetcode-sol/tree/master/0389-find-the-difference) |
+| [0434-number-of-segments-in-a-string](https://github.com/Trnk7/leetcode-sol/tree/master/0434-number-of-segments-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Trnk7/leetcode-sol/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/Trnk7/leetcode-sol/tree/master/0796-rotate-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Trnk7/leetcode-sol/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |

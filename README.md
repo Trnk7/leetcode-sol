@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0292-nim-game](https://github.com/Trnk7/leetcode-sol/tree/master/0292-nim-game) |
 | [2396-strictly-palindromic-number](https://github.com/Trnk7/leetcode-sol/tree/master/2396-strictly-palindromic-number) |
+| [3674-minimum-operations-to-equalize-array](https://github.com/Trnk7/leetcode-sol/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Array
 |  |
 | ------- |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Trnk7/leetcode-sol/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3285-find-indices-of-stable-mountains](https://github.com/Trnk7/leetcode-sol/tree/master/3285-find-indices-of-stable-mountains) |
 | [3379-transformed-array](https://github.com/Trnk7/leetcode-sol/tree/master/3379-transformed-array) |
+| [3674-minimum-operations-to-equalize-array](https://github.com/Trnk7/leetcode-sol/tree/master/3674-minimum-operations-to-equalize-array) |
 | [3895-count-digit-appearances](https://github.com/Trnk7/leetcode-sol/tree/master/3895-count-digit-appearances) |
 ## Sorting
 |  |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Trnk7/leetcode-sol/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/Trnk7/leetcode-sol/tree/master/0389-find-the-difference) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Trnk7/leetcode-sol/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [3674-minimum-operations-to-equalize-array](https://github.com/Trnk7/leetcode-sol/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Breadth-First Search
 |  |
 | ------- |

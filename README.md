@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Trnk7/leetcode-sol/tree/master/0179-largest-number) |
 | [0273-integer-to-english-words](https://github.com/Trnk7/leetcode-sol/tree/master/0273-integer-to-english-words) |
 | [0389-find-the-difference](https://github.com/Trnk7/leetcode-sol/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/Trnk7/leetcode-sol/tree/master/0392-is-subsequence) |
 | [0434-number-of-segments-in-a-string](https://github.com/Trnk7/leetcode-sol/tree/master/0434-number-of-segments-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Trnk7/leetcode-sol/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/Trnk7/leetcode-sol/tree/master/0796-rotate-string) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Trnk7/leetcode-sol/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Trnk7/leetcode-sol/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Trnk7/leetcode-sol/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/Trnk7/leetcode-sol/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/Trnk7/leetcode-sol/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Trnk7/leetcode-sol/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Trnk7/leetcode-sol/tree/master/0977-squares-of-a-sorted-array) |
@@ -367,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/Trnk7/leetcode-sol/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Trnk7/leetcode-sol/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/Trnk7/leetcode-sol/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/Trnk7/leetcode-sol/tree/master/0392-is-subsequence) |
 ## Combinatorics
 |  |
 | ------- |

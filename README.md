@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Trnk7/leetcode-sol/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Trnk7/leetcode-sol/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Trnk7/leetcode-sol/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3894-traffic-signal-color](https://github.com/Trnk7/leetcode-sol/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2396-strictly-palindromic-number](https://github.com/Trnk7/leetcode-sol/tree/master/2396-strictly-palindromic-number) |
 | [2427-number-of-common-factors](https://github.com/Trnk7/leetcode-sol/tree/master/2427-number-of-common-factors) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Trnk7/leetcode-sol/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/Trnk7/leetcode-sol/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Trnk7/leetcode-sol/tree/master/3895-count-digit-appearances) |
 ## Two Pointers
 |  |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Trnk7/leetcode-sol/tree/master/2295-replace-elements-in-an-array) |
 | [2326-spiral-matrix-iv](https://github.com/Trnk7/leetcode-sol/tree/master/2326-spiral-matrix-iv) |
 | [3379-transformed-array](https://github.com/Trnk7/leetcode-sol/tree/master/3379-transformed-array) |
+| [3894-traffic-signal-color](https://github.com/Trnk7/leetcode-sol/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |

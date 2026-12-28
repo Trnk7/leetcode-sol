@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0398-random-pick-index](https://github.com/Trnk7/leetcode-sol/tree/master/0398-random-pick-index) |
 | [0445-add-two-numbers-ii](https://github.com/Trnk7/leetcode-sol/tree/master/0445-add-two-numbers-ii) |
 | [0470-implement-rand10-using-rand7](https://github.com/Trnk7/leetcode-sol/tree/master/0470-implement-rand10-using-rand7) |
+| [0492-construct-the-rectangle](https://github.com/Trnk7/leetcode-sol/tree/master/0492-construct-the-rectangle) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Trnk7/leetcode-sol/tree/master/1266-minimum-time-visiting-all-points) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Trnk7/leetcode-sol/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Trnk7/leetcode-sol/tree/master/1401-circle-and-rectangle-overlapping) |

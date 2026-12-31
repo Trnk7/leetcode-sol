@@ -446,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Trnk7/leetcode-sol/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/Trnk7/leetcode-sol/tree/master/1791-find-center-of-star-graph) |
 ## Counting Sort
 |  |
 | ------- |

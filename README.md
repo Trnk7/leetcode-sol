@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Trnk7/leetcode-sol/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Trnk7/leetcode-sol/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/Trnk7/leetcode-sol/tree/master/0496-next-greater-element-i) |
+| [0645-set-mismatch](https://github.com/Trnk7/leetcode-sol/tree/master/0645-set-mismatch) |
 | [0697-degree-of-an-array](https://github.com/Trnk7/leetcode-sol/tree/master/0697-degree-of-an-array) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Trnk7/leetcode-sol/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Trnk7/leetcode-sol/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/Trnk7/leetcode-sol/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/Trnk7/leetcode-sol/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Trnk7/leetcode-sol/tree/master/0496-next-greater-element-i) |
+| [0645-set-mismatch](https://github.com/Trnk7/leetcode-sol/tree/master/0645-set-mismatch) |
 | [0695-max-area-of-island](https://github.com/Trnk7/leetcode-sol/tree/master/0695-max-area-of-island) |
 | [0697-degree-of-an-array](https://github.com/Trnk7/leetcode-sol/tree/master/0697-degree-of-an-array) |
 | [0733-flood-fill](https://github.com/Trnk7/leetcode-sol/tree/master/0733-flood-fill) |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/Trnk7/leetcode-sol/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/Trnk7/leetcode-sol/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Trnk7/leetcode-sol/tree/master/0455-assign-cookies) |
+| [0645-set-mismatch](https://github.com/Trnk7/leetcode-sol/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/Trnk7/leetcode-sol/tree/master/0977-squares-of-a-sorted-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/Trnk7/leetcode-sol/tree/master/1833-maximum-ice-cream-bars) |
 ## Bucket Sort
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0201-bitwise-and-of-numbers-range](https://github.com/Trnk7/leetcode-sol/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0338-counting-bits](https://github.com/Trnk7/leetcode-sol/tree/master/0338-counting-bits) |
 | [0389-find-the-difference](https://github.com/Trnk7/leetcode-sol/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/Trnk7/leetcode-sol/tree/master/0645-set-mismatch) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Trnk7/leetcode-sol/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/Trnk7/leetcode-sol/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Breadth-First Search

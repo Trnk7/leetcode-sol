@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Trnk7/leetcode-sol/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Trnk7/leetcode-sol/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/Trnk7/leetcode-sol/tree/master/0037-sudoku-solver) |
+| [0041-first-missing-positive](https://github.com/Trnk7/leetcode-sol/tree/master/0041-first-missing-positive) |
 | [0138-copy-list-with-random-pointer](https://github.com/Trnk7/leetcode-sol/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/Trnk7/leetcode-sol/tree/master/0142-linked-list-cycle-ii) |
 | [0219-contains-duplicate-ii](https://github.com/Trnk7/leetcode-sol/tree/master/0219-contains-duplicate-ii) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Trnk7/leetcode-sol/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/Trnk7/leetcode-sol/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Trnk7/leetcode-sol/tree/master/0039-combination-sum) |
+| [0041-first-missing-positive](https://github.com/Trnk7/leetcode-sol/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Trnk7/leetcode-sol/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Trnk7/leetcode-sol/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Trnk7/leetcode-sol/tree/master/0054-spiral-matrix) |

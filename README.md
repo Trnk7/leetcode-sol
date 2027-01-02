@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Trnk7/leetcode-sol/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/Trnk7/leetcode-sol/tree/master/0012-integer-to-roman) |
 | [0089-gray-code](https://github.com/Trnk7/leetcode-sol/tree/master/0089-gray-code) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Trnk7/leetcode-sol/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Trnk7/leetcode-sol/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Trnk7/leetcode-sol/tree/master/0204-count-primes) |
 | [0273-integer-to-english-words](https://github.com/Trnk7/leetcode-sol/tree/master/0273-integer-to-english-words) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Trnk7/leetcode-sol/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/Trnk7/leetcode-sol/tree/master/0064-minimum-path-sum) |
 | [0079-word-search](https://github.com/Trnk7/leetcode-sol/tree/master/0079-word-search) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Trnk7/leetcode-sol/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Trnk7/leetcode-sol/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Trnk7/leetcode-sol/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/Trnk7/leetcode-sol/tree/master/0164-maximum-gap) |
@@ -418,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Trnk7/leetcode-sol/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0445-add-two-numbers-ii](https://github.com/Trnk7/leetcode-sol/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/Trnk7/leetcode-sol/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Trnk7/leetcode-sol/tree/master/0739-daily-temperatures) |
